@@ -1,13 +1,10 @@
-
-import './App.css'
-
-function App() {
-
+import Counter from './counter/Counter'
+function App(){
   return (
-    <>
-     <h1>HEADING</h1>
-    </>
-  )
+   <>
+    <Counter/>
+    {/* component calling */}
+   </>
+  );
 }
-
-export default App
+export default App;
